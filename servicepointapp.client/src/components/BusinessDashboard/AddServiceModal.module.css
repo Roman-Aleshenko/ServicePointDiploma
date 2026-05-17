@@ -1,0 +1,105 @@
+.overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(126, 104, 90, 0.3);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 32px;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 16px;
+  border: 1px solid #C2CAD0;
+  box-shadow: 0 8px 32px rgba(126, 104, 90, 0.15);
+  animation: slideUp 0.22s ease;
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.title {
+  font-size: 17px;
+  font-weight: 700;
+  color: #7E685A;
+  margin-bottom: 22px;
+  text-align: center;
+  letter-spacing: -0.2px;
+}
+
+.title::after {
+  content: '';
+  display: block;
+  width: 30px;
+  height: 3px;
+  background: linear-gradient(90deg, #E7717D, #AFD275);
+  border-radius: 2px;
+  margin: 8px auto 0;
+}
+
+.selectWrapper {
+  margin-bottom: 14px;
+}
+
+.label {
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: #9B8E87;
+  margin-bottom: 5px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+}
+
+.select {
+  width: 100%;
+  padding: 11px 14px;
+  border: 1.5px solid #C2CAD0;
+  border-radius: 10px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  color: #7E685A;
+  background: #FAFAFA;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+  cursor: pointer;
+}
+
+.select:focus {
+  border-color: #E7717D;
+  box-shadow: 0 0 0 3px rgba(231, 113, 125, 0.1);
+  background: #fff;
+}
+
+.buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 24px;
+}
+
+.error {
+  color: #D45F6B;
+  font-size: 13px;
+  margin-bottom: 14px;
+  background: rgba(231, 113, 125, 0.07);
+  padding: 10px 14px;
+  border-radius: 10px;
+  text-align: center;
+  border-left: 3px solid #E7717D;
+  font-weight: 500;
+}

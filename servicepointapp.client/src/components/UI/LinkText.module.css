@@ -1,0 +1,12 @@
+.link {
+  color: #E7717D;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: color 0.15s;
+}
+
+.link:hover {
+  color: #D45F6B;
+}

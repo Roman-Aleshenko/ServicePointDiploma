@@ -1,0 +1,6 @@
+@ServicePointApp.Server_HostAddress = http://localhost:5234
+
+GET {{ServicePointApp.Server_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

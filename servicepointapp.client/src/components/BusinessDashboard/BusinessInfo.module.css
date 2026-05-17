@@ -1,0 +1,102 @@
+.card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #C2CAD0;
+  box-shadow: 0 1px 4px rgba(194, 202, 208, 0.12), 0 6px 20px rgba(194, 202, 208, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(194, 202, 208, 0.18), 0 14px 36px rgba(194, 202, 208, 0.14);
+}
+
+.cardTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: #C2B9B0;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid #C2CAD0;
+  text-align: center;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.view .field {
+  display: flex;
+  align-items: flex-start;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(194, 202, 208, 0.35);
+  gap: 12px;
+}
+
+.view .field:last-child {
+  border-bottom: none;
+}
+
+.label {
+  font-weight: 600;
+  color: #C2B9B0;
+  font-size: 11px;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  min-width: 80px;
+  padding-top: 2px;
+}
+
+.fieldValue {
+  font-size: 14px;
+  color: #7E685A;
+  font-weight: 500;
+  text-align: left;
+  flex: 1;
+  word-break: break-word;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.message {
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  margin-bottom: 12px;
+  font-weight: 500;
+}
+
+.success {
+  background-color: rgba(175, 210, 117, 0.15);
+  color: #5A7A35;
+  border-left: 3px solid #AFD275;
+}
+
+.error {
+  background-color: rgba(231, 113, 125, 0.08);
+  color: #D45F6B;
+  border-left: 3px solid #E7717D;
+}
+
+.view {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.buttonWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+  justify-content: center;
+}

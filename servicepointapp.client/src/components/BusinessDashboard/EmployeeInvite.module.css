@@ -1,0 +1,93 @@
+.card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #C2CAD0;
+  box-shadow: 0 1px 4px rgba(194, 202, 208, 0.12), 0 6px 20px rgba(194, 202, 208, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(194, 202, 208, 0.18), 0 14px 36px rgba(194, 202, 208, 0.14);
+}
+
+.cardTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: #C2B9B0;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid #C2CAD0;
+  text-align: center;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.inputWrapper {
+  position: relative;
+}
+
+.inputIcon {
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #C2B9B0;
+  font-size: 16px;
+  pointer-events: none;
+}
+
+.emailInput {
+  width: 100%;
+  padding: 11px 14px 11px 40px;
+  border: 1.5px solid #C2CAD0;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #7E685A;
+  background: #FAFAFA;
+  box-sizing: border-box;
+  font-family: 'Manrope', sans-serif;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.emailInput::placeholder {
+  color: #C2B9B0;
+}
+
+.emailInput:focus {
+  outline: none;
+  border-color: #E7717D;
+  box-shadow: 0 0 0 3px rgba(231, 113, 125, 0.1);
+  background: #fff;
+}
+
+.success {
+  color: #5A7A35;
+  background: rgba(175, 210, 117, 0.15);
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 4px;
+  border-left: 3px solid #AFD275;
+}
+
+.error {
+  color: #D45F6B;
+  background: rgba(231, 113, 125, 0.08);
+  padding: 10px 14px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 500;
+  margin-top: 4px;
+  border-left: 3px solid #E7717D;
+}

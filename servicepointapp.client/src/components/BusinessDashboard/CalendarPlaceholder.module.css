@@ -1,0 +1,53 @@
+.card {
+  background: #FFFFFF;
+  border-radius: 20px;
+  padding: 28px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.04), 0 8px 24px rgba(195,141,158,0.08);
+  border: 1px solid rgba(195,141,158,0.15);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease;
+  min-height: 160px;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(0,0,0,0.06), 0 16px 40px rgba(195,141,158,0.14);
+}
+
+.cardTitle {
+  font-weight: 700;
+  margin-bottom: 20px;
+  padding-bottom: 14px;
+  border-bottom: 1.5px solid rgba(195,141,158,0.25);
+  text-align: center;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  font-size: 11px;
+  color: #C38D9E;
+}
+
+.placeholderInner {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+}
+
+.placeholderIcon {
+  width: 48px;
+  height: 48px;
+  border-radius: 14px;
+  background: linear-gradient(135deg, rgba(226,125,96,0.12), rgba(195,141,158,0.18));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+}
+
+.placeholder {
+  color: #C0BAB5;
+  font-size: 13px;
+  text-align: center;
+}

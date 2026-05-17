@@ -1,0 +1,123 @@
+.card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #C2CAD0;
+  box-shadow: 0 1px 4px rgba(194, 202, 208, 0.12), 0 6px 20px rgba(194, 202, 208, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(194, 202, 208, 0.18), 0 14px 36px rgba(194, 202, 208, 0.14);
+}
+
+.cardTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: #C2B9B0;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid #C2CAD0;
+  text-align: center;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  flex: 1;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 12px;
+  border-radius: 10px;
+  margin-bottom: 6px;
+  background: #F8F6F4;
+  transition: background 0.15s ease;
+}
+
+.item:hover {
+  background: rgba(194, 185, 176, 0.2);
+}
+
+.itemLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.itemIcon {
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: linear-gradient(135deg, rgba(231,113,125,0.12), rgba(194,185,176,0.18));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #E7717D;
+  font-size: 14px;
+  flex-shrink: 0;
+}
+
+.itemName {
+  font-weight: 600;
+  color: #7E685A;
+  font-size: 14px;
+}
+
+.itemBadges {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.badge {
+  background: rgba(231, 113, 125, 0.1);
+  color: #D45F6B;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.badgeDuration {
+  background: rgba(194, 185, 176, 0.2);
+  color: #7E685A;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: 20px;
+}
+
+.empty, .loading {
+  text-align: center;
+  color: #C2B9B0;
+  padding: 32px 0;
+  font-size: 14px;
+}
+
+.buttonWrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 18px;
+  padding-top: 14px;
+  border-top: 1px solid #C2CAD0;
+}
+
+.error {
+  color: #D45F6B;
+  font-size: 13px;
+  margin-bottom: 12px;
+  text-align: center;
+  background: rgba(231, 113, 125, 0.07);
+  padding: 8px 12px;
+  border-radius: 8px;
+}

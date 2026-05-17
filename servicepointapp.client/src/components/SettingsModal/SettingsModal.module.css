@@ -1,0 +1,77 @@
+.overlay {
+  position: fixed;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background-color: rgba(126, 104, 90, 0.3);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.modal {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 500px;
+  width: 100%;
+  margin: 0 16px;
+  position: relative;
+  border: 1px solid #C2CAD0;
+  box-shadow: 0 8px 32px rgba(126, 104, 90, 0.15);
+}
+
+.closeBtn {
+  position: absolute;
+  top: 14px; right: 14px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  color: #C2B9B0;
+  cursor: pointer;
+  transition: color 0.2s;
+  line-height: 1;
+}
+
+.closeBtn:hover { color: #E7717D; }
+
+.title {
+  font-size: 20px;
+  font-weight: 700;
+  color: #7E685A;
+  margin-bottom: 24px;
+  text-align: center;
+  letter-spacing: -0.2px;
+}
+
+.content { margin-top: 8px; }
+
+.actionBlock h3 {
+  font-size: 15px;
+  font-weight: 700;
+  color: #7E685A;
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.message {
+  background-color: rgba(175, 210, 117, 0.15);
+  color: #5A7A35;
+  padding: 10px 14px;
+  border-radius: 10px;
+  margin-bottom: 16px;
+  font-size: 13px;
+  border-left: 3px solid #AFD275;
+  font-weight: 500;
+}
+
+.divider {
+  height: 1px;
+  background-color: #C2CAD0;
+  margin: 24px 0;
+}
+
+.btnRow {
+  margin-top: 16px;
+  text-align: center;
+}

@@ -1,0 +1,98 @@
+.card {
+  background: #FFFFFF;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  display: flex;
+  flex-direction: column;
+}
+.cardTitle {
+  font-size: 20px;
+  font-weight: 600;
+  color: #2D3748;
+  margin-bottom: 16px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #C38D9E;
+  text-align: center;          /* ← центрирование */
+}
+.select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #C38D9E;
+  border-radius: 8px;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  color: #2D3748;
+  background: #FFFFFF;
+  margin-bottom: 16px;
+}
+.select:focus {
+  outline: none;
+  border-color: #E27D60;
+}
+.scheduleGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: center;
+}
+.scheduleCard {
+  background: #FFF8F0;
+  border-radius: 12px;
+  padding: 16px;
+  width: 110px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.dayName {
+  font-size: 14px;
+  color: #2D3748;
+  margin-bottom: 8px;
+}
+.timeSlot {
+  font-size: 14px;
+  color: #4A5568;
+  margin-bottom: 8px;
+}
+.dayOff {
+  font-size: 14px;
+  color: #A0AEC0;
+  margin-bottom: 8px;
+}
+.deleteBtn {
+  background: none;
+  border: none;
+  color: #E27D60;
+  cursor: pointer;
+  margin-left: 4px;
+}
+.editBtn {
+  background: none;
+  border: 1px solid #C38D9E;
+  border-radius: 4px;
+  padding: 2px 8px;
+  cursor: pointer;
+  color: #E27D60;
+}
+.editForm {
+  margin-top: 16px;
+  padding: 12px;
+  background: #FFF8F0;
+  border-radius: 8px;
+}
+.editForm h3 {
+  font-size: 16px;
+  margin-bottom: 8px;
+  color: #2D3748;
+}
+.editForm input[type="time"] {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #C38D9E;
+  border-radius: 6px;
+  margin-bottom: 8px;
+}
+
+.error { color: #E27D60; margin-top: 8px; font-size: 14px; }

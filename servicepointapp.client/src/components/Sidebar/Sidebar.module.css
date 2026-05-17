@@ -1,0 +1,138 @@
+.overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(126, 104, 90, 0.25);
+  backdrop-filter: blur(2px);
+  z-index: 99;
+  opacity: 0;
+  visibility: hidden;
+  transition: opacity 0.3s, visibility 0.3s;
+}
+
+.overlayVisible {
+  opacity: 1;
+  visibility: visible;
+}
+
+.sidebar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 272px;
+  background-color: #FFFFFF;
+  z-index: 100;
+  transform: translateX(-100%);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 4px 0 24px rgba(194, 202, 208, 0.25);
+  border-right: 1px solid #C2CAD0;
+}
+
+.open {
+  transform: translateX(0);
+}
+
+.logo {
+  padding: 20px 24px;
+  border-bottom: 1px solid #C2CAD0;
+}
+
+.logoText {
+  font-size: 22px;
+  font-weight: 800;
+  color: #E7717D;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+}
+
+.nav {
+  flex: 1;
+  padding: 12px 8px;
+}
+
+.navLink {
+  display: block;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #7E685A;
+  text-decoration: none;
+  border-radius: 10px;
+  margin-bottom: 2px;
+  transition: all 0.15s;
+}
+
+.navLink:hover {
+  background-color: rgba(231, 113, 125, 0.08);
+  color: #E7717D;
+}
+
+.active {
+  background-color: rgba(231, 113, 125, 0.1);
+  color: #E7717D;
+  font-weight: 700;
+}
+
+/* ─── Categories accordion ─── */
+
+.catToggle {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 12px 16px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #7E685A;
+  background: none;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-bottom: 2px;
+  transition: background-color 0.15s, color 0.15s;
+  font-family: 'Manrope', sans-serif;
+}
+
+.catToggle:hover,
+.catToggleOpen {
+  background-color: rgba(231, 113, 125, 0.08);
+  color: #E7717D;
+}
+
+.catList {
+  padding-left: 8px;
+  margin-bottom: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+}
+
+.catLink {
+  display: block;
+  padding: 9px 16px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #9B8E87;
+  text-decoration: none;
+  border-radius: 8px;
+  transition: background-color 0.15s, color 0.15s;
+  border-left: 2px solid transparent;
+}
+
+.catLink:hover {
+  background-color: rgba(231, 113, 125, 0.07);
+  color: #E7717D;
+  border-left-color: #E7717D;
+}
+
+.catLinkActive {
+  background-color: rgba(231, 113, 125, 0.1);
+  color: #E7717D;
+  font-weight: 700;
+  border-left-color: #E7717D;
+}

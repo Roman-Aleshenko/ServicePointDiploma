@@ -1,0 +1,357 @@
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 64px;
+  background-color: #FFFFFF;
+  border-bottom: 1px solid #C2CAD0;
+  box-shadow: 0 2px 12px rgba(194, 202, 208, 0.2);
+  display: flex;
+  align-items: center;
+  padding: 0 24px;
+  z-index: 100;
+  justify-content: space-between;
+}
+
+.left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.menuButton {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 8px;
+  transition: background-color 0.2s;
+}
+
+.menuButton:hover {
+  background-color: rgba(194, 185, 176, 0.25);
+}
+
+.menuIcon {
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #7E685A;
+  position: relative;
+}
+
+.menuIcon::before,
+.menuIcon::after {
+  content: '';
+  display: block;
+  width: 22px;
+  height: 2px;
+  background-color: #7E685A;
+  position: absolute;
+  left: 0;
+}
+
+.menuIcon::before {
+  top: -7px;
+}
+
+.menuIcon::after {
+  top: 7px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: 800;
+  color: #E7717D;
+  text-decoration: none;
+  letter-spacing: -0.5px;
+  transition: color 0.2s;
+}
+
+.logo:hover {
+  color: #D45F6B;
+}
+
+.center {
+  flex: 1;
+  max-width: 480px;
+  margin: 0 24px;
+}
+
+.searchWrapper {
+  position: relative;
+  width: 100%;
+}
+
+.searchContainer {
+  display: flex;
+  align-items: center;
+  background-color: #F8F6F4;
+  border: 1.5px solid #C2CAD0;
+  border-radius: 10px;
+  overflow: hidden;
+  transition: border-color 0.2s;
+}
+
+.searchContainer:focus-within {
+  border-color: #E7717D;
+}
+
+/* Suggestions dropdown */
+.suggestionsList {
+  position: absolute;
+  top: calc(100% + 6px);
+  left: 0;
+  right: 0;
+  background: #FFFFFF;
+  border: 1.5px solid #C2CAD0;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(126, 104, 90, 0.12);
+  z-index: 200;
+  list-style: none;
+  padding: 6px;
+  margin: 0;
+  overflow: hidden;
+}
+
+.suggestionItem {
+  padding: 10px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s;
+}
+
+.suggestionItem:hover {
+  background-color: rgba(231, 113, 125, 0.07);
+}
+
+.suggestionTitle {
+  font-size: 14px;
+  font-weight: 600;
+  color: #7E685A;
+  margin-bottom: 3px;
+}
+
+.suggestionMeta {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: #9B8E87;
+}
+
+.suggestionCity {
+  background: rgba(194, 202, 208, 0.3);
+  padding: 1px 7px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+
+.suggestionRemote {
+  color: #E7717D;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.searchInput {
+  flex: 1;
+  border: none;
+  padding: 9px 14px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  color: #7E685A;
+  background: transparent;
+  outline: none;
+}
+
+.searchInput::placeholder {
+  color: #C2B9B0;
+}
+
+.searchButton {
+  background-color: #E7717D;
+  border: none;
+  color: #FFFFFF;
+  padding: 9px 14px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  align-self: stretch;
+  transition: background-color 0.2s;
+}
+
+.searchButton:hover {
+  background-color: #D45F6B;
+}
+
+.right {
+  display: flex;
+  align-items: center;
+}
+
+.profileWrapper {
+  position: relative;
+}
+
+.profileButton {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #7E685A;
+  padding: 8px 10px;
+  border-radius: 10px;
+  transition: background-color 0.2s;
+}
+
+.profileButton:hover {
+  background-color: rgba(194, 185, 176, 0.25);
+}
+
+.userName {
+  font-size: 14px;
+  font-weight: 600;
+  color: #7E685A;
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 6px);
+  right: 0;
+  background-color: #FFFFFF;
+  border-radius: 12px;
+  border: 1px solid #C2CAD0;
+  box-shadow: 0 4px 20px rgba(126, 104, 90, 0.12);
+  min-width: 200px;
+  padding: 6px;
+  z-index: 101;
+}
+
+.dropdownItem {
+  display: block;
+  padding: 9px 14px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #7E685A;
+  text-decoration: none;
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.15s;
+  font-family: 'Manrope', sans-serif;
+}
+
+.dropdownItem:hover {
+  background-color: rgba(231, 113, 125, 0.08);
+  color: #E7717D;
+}
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(126, 104, 90, 0.3);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 200;
+}
+
+.modal {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 32px;
+  max-width: 400px;
+  width: 100%;
+  margin: 0 16px;
+  position: relative;
+  border: 1px solid #C2CAD0;
+  box-shadow: 0 8px 32px rgba(126, 104, 90, 0.15);
+}
+
+.modalClose {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  background: none;
+  border: none;
+  font-size: 16px;
+  cursor: pointer;
+  color: #C2B9B0;
+  transition: color 0.2s;
+  line-height: 1;
+}
+
+.modalClose:hover {
+  color: #E7717D;
+}
+
+.modalTitle {
+  font-size: 20px;
+  font-weight: 700;
+  color: #7E685A;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+.modalText {
+  font-size: 14px;
+  color: #9B8E87;
+  margin-bottom: 24px;
+  text-align: center;
+  line-height: 1.6;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.primaryButton {
+  padding: 11px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  background-color: #E7717D;
+  color: #FFFFFF;
+  border: none;
+  font-family: 'Manrope', sans-serif;
+}
+
+.primaryButton:hover {
+  background-color: #D45F6B;
+}
+
+.secondaryButton {
+  padding: 11px 24px;
+  border-radius: 10px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, border-color 0.2s;
+  background-color: transparent;
+  color: #7E685A;
+  border: 1.5px solid #C2CAD0;
+  font-family: 'Manrope', sans-serif;
+}
+
+.secondaryButton:hover {
+  background-color: #C2B9B0;
+  color: #FFFFFF;
+  border-color: #C2B9B0;
+}

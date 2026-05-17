@@ -1,0 +1,300 @@
+.card {
+  background: #FFFFFF;
+  border-radius: 16px;
+  padding: 24px;
+  border: 1px solid #C2CAD0;
+  box-shadow: 0 1px 4px rgba(194, 202, 208, 0.12), 0 6px 20px rgba(194, 202, 208, 0.1);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease;
+}
+
+.card:hover {
+  box-shadow: 0 4px 12px rgba(194, 202, 208, 0.18), 0 14px 36px rgba(194, 202, 208, 0.14);
+}
+
+.cardTitle {
+  font-size: 11px;
+  font-weight: 700;
+  color: #C2B9B0;
+  margin-bottom: 18px;
+  padding-bottom: 12px;
+  border-bottom: 1.5px solid #C2CAD0;
+  text-align: center;
+  letter-spacing: 0.8px;
+  text-transform: uppercase;
+}
+
+.dropdownWrapper {
+  position: relative;
+  width: 100%;
+  margin-bottom: 18px;
+}
+
+.dropdownTrigger {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 11px 14px;
+  border: 1.5px solid #C2CAD0;
+  border-radius: 10px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  color: #7E685A;
+  background: #FAFAFA;
+  cursor: pointer;
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.15s;
+  text-align: left;
+}
+
+.dropdownTrigger:hover {
+  border-color: #C2B9B0;
+  background: #fff;
+}
+
+.dropdownTrigger:focus {
+  outline: none;
+  border-color: #E7717D;
+  box-shadow: 0 0 0 3px rgba(231, 113, 125, 0.1);
+  background: #fff;
+}
+
+.dropdownValue {
+  flex: 1;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.dropdownArrow {
+  font-size: 13px;
+  color: #C2B9B0;
+  margin-left: 8px;
+  transition: transform 0.2s;
+  display: inline-block;
+}
+
+.dropdownArrowOpen {
+  transform: rotate(180deg);
+}
+
+.dropdownList {
+  position: absolute;
+  top: calc(100% + 4px);
+  left: 0;
+  right: 0;
+  background: #fff;
+  border: 1.5px solid #C2CAD0;
+  border-radius: 10px;
+  box-shadow: 0 6px 24px rgba(194, 202, 208, 0.25);
+  list-style: none;
+  margin: 0;
+  padding: 6px 0;
+  z-index: 100;
+  max-height: 220px;
+  overflow-y: auto;
+}
+
+.dropdownItem {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 9px 14px;
+  font-size: 14px;
+  color: #7E685A;
+  cursor: pointer;
+  transition: background 0.12s;
+}
+
+.dropdownItem:hover {
+  background: rgba(231, 113, 125, 0.05);
+}
+
+.dropdownItemActive {
+  background: rgba(231, 113, 125, 0.08);
+  color: #E7717D;
+  font-weight: 600;
+}
+
+.dropdownItemAvatar {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #E7717D, #AFD275);
+  color: #fff;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.dropdownItemDot {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #F0EDE9;
+  flex-shrink: 0;
+}
+
+.scheduleGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 8px;
+  margin-bottom: 14px;
+}
+
+.scheduleCard {
+  background: #F8F6F4;
+  border-radius: 10px;
+  padding: 10px 6px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  border: 1.5px solid transparent;
+  transition: border-color 0.2s, background 0.15s;
+}
+
+.scheduleCard:hover {
+  border-color: #C2CAD0;
+  background: rgba(194, 202, 208, 0.12);
+}
+
+.scheduleCardActive {
+  background: rgba(231, 113, 125, 0.06);
+  border-color: rgba(231, 113, 125, 0.3);
+}
+
+.dayName {
+  font-size: 11px;
+  font-weight: 700;
+  color: #7E685A;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.timeSlot {
+  font-size: 11px;
+  color: #E7717D;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  flex-direction: column;
+}
+
+.dayOff {
+  font-size: 11px;
+  color: #C2B9B0;
+  font-weight: 500;
+}
+
+.deleteBtn {
+  background: rgba(231, 113, 125, 0.1);
+  border: none;
+  border-radius: 6px;
+  color: #E7717D;
+  cursor: pointer;
+  font-size: 10px;
+  padding: 2px 7px;
+  transition: background 0.15s;
+  font-weight: 700;
+}
+
+.deleteBtn:hover {
+  background: rgba(231, 113, 125, 0.2);
+}
+
+.editBtn {
+  background: none;
+  border: 1.5px solid #C2CAD0;
+  border-radius: 6px;
+  padding: 2px 10px;
+  cursor: pointer;
+  color: #C2B9B0;
+  font-size: 13px;
+  font-weight: 600;
+  transition: all 0.15s;
+  line-height: 1.4;
+}
+
+.editBtn:hover {
+  background: rgba(194, 202, 208, 0.15);
+  border-color: #C2B9B0;
+  color: #7E685A;
+}
+
+.editForm {
+  margin-top: 14px;
+  padding: 18px;
+  background: #F8F6F4;
+  border-radius: 12px;
+  border: 1px solid #C2CAD0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.editForm h3 {
+  font-size: 11px;
+  font-weight: 700;
+  color: #C2B9B0;
+  text-transform: uppercase;
+  letter-spacing: 0.6px;
+  margin: 0 0 2px;
+}
+
+.timeInputs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.timeLabel {
+  font-size: 11px;
+  font-weight: 600;
+  color: #9B8E87;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.editForm input[type="time"] {
+  width: 100%;
+  padding: 9px 12px;
+  border: 1.5px solid #C2CAD0;
+  border-radius: 8px;
+  font-family: 'Manrope', sans-serif;
+  font-size: 14px;
+  color: #7E685A;
+  background: #fff;
+  box-sizing: border-box;
+  transition: border-color 0.2s;
+}
+
+.editForm input[type="time"]:focus {
+  outline: none;
+  border-color: #E7717D;
+  box-shadow: 0 0 0 3px rgba(231, 113, 125, 0.1);
+}
+
+.editFormButtons {
+  display: flex;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.error {
+  color: #D45F6B;
+  margin-top: 4px;
+  font-size: 13px;
+  background: rgba(231, 113, 125, 0.08);
+  padding: 8px 12px;
+  border-radius: 8px;
+  font-weight: 500;
+}

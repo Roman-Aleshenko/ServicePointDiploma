@@ -1,0 +1,42 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Тест чата</title>
+</head>
+<body>
+    <h1>Чат (тест)</h1>
+    <input id="tokenInput" type="text" placeholder="Введите JWT токен" style="width:300px" />
+    <button onclick="connect()">Подключиться</button>
+    <hr />
+    <input id="orderIdInput" type="number" placeholder="OrderId" />
+    <input id="messageInput" type="text" placeholder="Сообщение" />
+    <button onclick="send()">Отправить</button>
+    <ul id="messages"></ul>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/microsoft-signalr/6.0.0/signalr.min.js"></script>
+    <script>
+        let connection;
+        window.connect = function() {
+            const token = document.getElementById("tokenInput").value;
+            connection = new signalR.HubConnectionBuilder()
+                .withUrl("/chatHub", { accessTokenFactory: () => token })
+                .build();
+
+            connection.on("ReceiveMessage", (msg) => {
+                const li = document.createElement("li");
+                li.textContent = `[${msg.senderName || msg.senderUserId}] ${msg.text} (${new Date(msg.sentAt).toLocaleTimeString()})`;
+                document.getElementById("messages").appendChild(li);
+            });
+
+            connection.start().then(() => console.log("Connected")).catch(err => console.error(err));
+        };
+
+        window.send = function() {
+            const orderId = parseInt(document.getElementById("orderIdInput").value);
+            const message = document.getElementById("messageInput").value;
+            if (connection) connection.invoke("SendMessage", orderId, message);
+        };
+    </script>
+</body>
+</html>

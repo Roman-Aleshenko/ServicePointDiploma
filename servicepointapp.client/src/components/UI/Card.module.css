@@ -1,0 +1,10 @@
+.card {
+  background-color: #FFFFFF;
+  border-radius: 16px;
+  padding: 32px;
+  box-shadow: 0 1px 4px rgba(126, 104, 90, 0.06), 0 6px 20px rgba(194, 202, 208, 0.18);
+  border: 1px solid #C2CAD0;
+  max-width: 420px;
+  width: 100%;
+  margin: 0 auto;
+}

@@ -1,0 +1,1 @@
+C:\Users\roman\source\repos\ServicePointApp\servicepointapp.client\obj\Debug\servicepointapp.client.esproj.CoreCompileInputs.cache
